@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StaffSync - Workforce Management Platform</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+.bg-grid{
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+background-size:60px 60px;
+}
+
+.gradient{
+background:linear-gradient(
+90deg,
+#22d3ee,
+#3b82f6
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.glass{
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+box-shadow:0 8px 32px rgba(0,0,0,.25);
+transition:.3s;
+}
+
+.glass:hover{
+transform:translateY(-5px);
+border-color:rgba(34,211,238,.2);
+}
+
+.glow{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:900px;
+height:900px;
+background:rgba(34,211,238,.08);
+filter:blur(200px);
+border-radius:9999px;
+pointer-events:none;
+}
+
+</style>
+
+</head>
+
+<body class="bg-grid">
+
+<div class="glow"></div>
+
+<!-- Navbar -->
+
+<nav class="relative z-10">
+
+<div class="max-w-7xl mx-auto px-6 py-8">
+
+<div class="flex justify-between items-center">
+
+<h1 class="text-4xl font-black tracking-tight">
+
+Staff<span class="text-cyan-400">Sync</span>
+
+</h1>
+
+<div class="hidden md:flex items-center gap-10 text-slate-400">
+
+<a href="#features" class="hover:text-white transition">
+Features
+</a>
+
+<a href="#why" class="hover:text-white transition">
+Why StaffSync
+</a>
+
+<a href="#contact" class="hover:text-white transition">
+Contact
+</a>
+
+</div>
+
+<a
+href="https://staffsync-work-force-management-pla.vercel.app/"
+class="md:hidden text-cyan-400 font-semibold">
+
+Demo
+
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<section class="min-h-screen flex items-center py-20 lg:py-0">
+
+<div class="max-w-7xl mx-auto px-6 w-full">
+
+<div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+
+<div>
+
+<div
+class="
+inline-flex
+items-center
+gap-2
+px-4
+py-2
+rounded-full
+bg-cyan-500/10
+border
+border-cyan-500/20
+text-cyan-300
+font-medium
+">
+
+<span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+
+Trusted Workforce Management Platform
+
+</div>
+
+<h1
+class="
+mt-8
+text-5xl
+sm:text-6xl
+lg:text-[92px]
+font-black
+leading-[0.9]
+tracking-[-4px]
+">
+
+Manage Your
+
+<span class="gradient">
+Workforce
+</span>
+
+Without Chaos
+
+</h1>
+
+<p
+class="
+mt-8
+max-w-xl
+text-lg
+sm:text-xl
+leading-relaxed
+text-slate-400
+">
+
+Assign tasks, manage employees,
+track productivity and streamline operations
+through one modern workforce management platform.
+</p>
+
+<div class="flex flex-wrap gap-4 mt-10">
+
+<a
+href="https://staffsync-work-force-management-pla.vercel.app/"
+class="
+px-8
+py-4
+rounded-2xl
+font-semibold
+bg-cyan-500
+text-slate-950
+hover:scale-105
+duration-300
+shadow-[0_0_30px_rgba(34,211,238,.25)]
+">
+
+Launch Demo →
+
+</a>
+
+<a
+href="https://github.com/karan061028/Staffsync---WorkForce-Management-Platform"
+class="
+px-8
+py-4
+rounded-2xl
+border
+border-white/10
+bg-white/5
+hover:bg-white/10
+duration-300
+">
+
+GitHub
+
+</a>
+
+</div>
+
+<div class="mt-10 text-slate-500 max-w-lg">
+
+Trusted by teams to manage employees,
+tasks and productivity efficiently.
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="relative mt-10 lg:mt-0">
+
+<div
+class="
+absolute
+inset-0
+bg-cyan-500/10
+blur-3xl
+rounded-[40px]
+">
+</div>
+
+<div
+class="
+glass
+relative
+rounded-[40px]
+p-6
+lg:p-10
+">
+
+<div class="flex justify-between items-center">
+
+<div>
+
+<p class="text-slate-500">
+Platform Overview
+</p>
+
+<h3 class="text-2xl font-bold">
+StaffSync Analytics
+</h3>
+
+</div>
+
+<div
+class="
+px-3
+py-1
+rounded-full
+bg-green-500/10
+text-green-400
+text-sm
+">
+
+Live
+
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-8 mt-10">
+
+<div>
+
+<p class="text-slate-500">
+Tasks
+</p>
+
+<h2 class="text-4xl lg:text-5xl font-black text-cyan-400">
+
+500+
+
+</h2>
+
+</div>
+
+<div>
+
+<p class="text-slate-500">
+Success
+</p>
+
+<h2 class="text-4xl lg:text-5xl font-black">
+
+95%
+
+</h2>
+
+</div>
+
+<div>
+
+<p class="text-slate-500">
+Employees
+</p>
+
+<h2 class="text-4xl lg:text-5xl font-black">
+
+100+
+
+</h2>
+
+</div>
+
+<div>
+
+<p class="text-slate-500">
+Availability
+</p>
+
+<h2 class="text-4xl lg:text-5xl font-black">
+
+24/7
+
+</h2>
+
+</div>
+
+</div>
+
+<div class="mt-10">
+
+<div class="flex justify-between mb-3">
+
+<span class="text-slate-400">
+Task Completion
+</span>
+
+<span>
+95%
+</span>
+
+</div>
+
+<div class="h-3 rounded-full bg-white/5">
+
+<div
+class="
+h-3
+rounded-full
+bg-gradient-to-r
+from-cyan-400
+to-blue-500
+w-[95%]
+">
+</div>
+
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-3 mt-8">
+
+<div class="glass p-4 rounded-2xl">
+⚡ Real-Time Updates
+</div>
+
+<div class="glass p-4 rounded-2xl">
+🔒 JWT Security
+</div>
+
+<div class="glass p-4 rounded-2xl">
+📊 Analytics
+</div>
+
+<div class="glass p-4 rounded-2xl">
+👥 Employee Tracking
+</div>
+
+</div>
+
+<div
+class="
+mt-8
+p-5
+rounded-2xl
+bg-white/5
+border
+border-white/10
+">
+
+<p class="text-slate-400">
+
+Real-time employee management,
+task assignment, analytics and
+productivity tracking from a
+single platform.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="features" class="py-32">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-20">
+
+<p class="text-cyan-400 font-semibold">
+FEATURES
+</p>
+
+<h2 class="text-4xl md:text-6xl font-black mt-4">
+Everything Your Team Needs
+</h2>
+
+<p class="text-slate-400 mt-6 max-w-2xl mx-auto">
+Powerful tools to manage employees, tasks and productivity from a single platform.
+</p>
+
+</div>
+
+<div class="grid lg:grid-cols-3 gap-6">
+
+<div class="glass p-8 rounded-[32px] lg:col-span-2">
+
+<div class="text-5xl mb-6">📋</div>
+
+<h3 class="text-3xl font-bold">
+Task Management
+</h3>
+
+<p class="text-slate-400 mt-4">
+Create, assign and track tasks efficiently with complete visibility across your workforce.
+</p>
+
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+
+<div class="text-5xl mb-6">👥</div>
+
+<h3 class="text-2xl font-bold">
+Employee Dashboard
+</h3>
+
+<p class="text-slate-400 mt-4">
+Dedicated employee workspace with task tracking and updates.
+</p>
+
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+
+<div class="text-5xl mb-6">⚡</div>
+
+<h3 class="text-2xl font-bold">
+Real-Time Updates
+</h3>
+
+<p class="text-slate-400 mt-4">
+Instant communication powered by Socket.io.
+</p>
+
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+
+<div class="text-5xl mb-6">📊</div>
+
+<h3 class="text-2xl font-bold">
+Analytics
+</h3>
+
+<p class="text-slate-400 mt-4">
+Visual reports and insights for performance tracking.
+</p>
+
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+
+<div class="text-5xl mb-6">🔒</div>
+
+<h3 class="text-2xl font-bold">
+JWT Security
+</h3>
+
+<p class="text-slate-400 mt-4">
+Role-based authentication and secure access control.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="why" class="py-32">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="grid lg:grid-cols-2 gap-10">
+
+<div class="glass p-10 rounded-[40px]">
+
+<p class="text-cyan-400 font-semibold">
+WHY STAFFSYNC
+</p>
+
+<h2 class="text-4xl md:text-5xl font-black mt-4">
+Built For Growing Teams
+</h2>
+
+<p class="text-slate-400 mt-6 text-lg leading-relaxed">
+
+StaffSync simplifies workforce management by combining employee management,
+task assignment, productivity tracking and analytics into a single platform.
+
+</p>
+
+</div>
+
+<div class="space-y-6">
+
+<div class="glass p-8 rounded-[32px]">
+🚀 Faster Team Coordination
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+📈 Improved Productivity Tracking
+</div>
+
+<div class="glass p-8 rounded-[32px]">
+⚡ Real-Time Collaboration
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="py-32">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div
+class="
+rounded-[50px]
+p-12
+bg-gradient-to-r
+from-cyan-600
+to-blue-600
+">
+
+<h2 class="text-4xl md:text-5xl font-black">
+Project Highlights
+</h2>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+
+<div>✅ Admin Dashboard</div>
+<div>✅ Employee Dashboard</div>
+
+<div>✅ JWT Authentication</div>
+<div>✅ Task Assignment</div>
+
+<div>✅ Real-Time Updates</div>
+<div>✅ MongoDB Atlas</div>
+
+<div>✅ Analytics Dashboard</div>
+<div>✅ Responsive Design</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="py-32">
+
+<div class="max-w-5xl mx-auto px-6">
+
+<div class="glass rounded-[50px] p-14 text-center">
+
+<h2 class="text-4xl md:text-6xl font-black">
+
+Ready To Explore StaffSync?
+
+</h2>
+
+<p class="text-slate-400 text-lg mt-6">
+
+Experience a modern workforce management platform
+designed for productivity and collaboration.
+
+</p>
+
+<div class="mt-10 flex justify-center gap-4 flex-wrap">
+
+<a
+href="https://staffsync-work-force-management-pla.vercel.app/"
+class="
+px-8
+py-4
+rounded-2xl
+font-semibold
+bg-cyan-500
+text-slate-950
+hover:scale-105
+duration-300
+">
+
+Launch Demo →
+
+</a>
+
+<a
+href="https://github.com/karan061028/Staffsync---WorkForce-Management-Platform"
+class="
+px-8
+py-4
+rounded-2xl
+border
+border-white/10
+bg-white/5
+">
+
+GitHub
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer
+id="contact"
+class="
+border-t
+border-white/10
+py-12
+">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+<div>
+
+<h2 class="text-3xl font-black">
+
+Staff<span class="text-cyan-400">Sync</span>
+
+</h2>
+
+<p class="text-slate-500 mt-2">
+Workforce Management Platform
+</p>
+
+</div>
+
+<div class="text-slate-500 text-center md:text-right">
+
+Built by Karan Rohit <br>
+MERN Stack Developer
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
